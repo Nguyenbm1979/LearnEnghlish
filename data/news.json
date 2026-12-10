@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:30:19Z",
+  "generated_at": "2026-12-10T10:12:52Z",
   "source": "Breaking News English, News in Levels",
   "programs": [
     {
@@ -7,6 +7,18 @@
       "name": "Breaking News English (tin thật, audio thật, đa cấp độ)",
       "source_url": "https://breakingnewsenglish.com/",
       "items": [
+        {
+          "title": "Japan's Takaichi tops list of most powerful women",
+          "title_vi": "",
+          "link": "https://breakingnewsenglish.com/2612/261210-most-powerful-women.html",
+          "pubDate": "Thu, 10 Dec 2026 00:30:00 GMT",
+          "summary": "Dec 10, 2026. Japan's Prime Minister Sanae Takaichi has been named the world's most powerful woman.",
+          "summary_vi": "",
+          "audio": "https://breakingnewsenglish.com/2612/261210-most-powerful-women.mp3",
+          "embed": "",
+          "image": "http://www.breakingnewsenglish.com/2612/261210-most-powerful-women1.jpg",
+          "duration": ""
+        },
         {
           "title": "Young Africans choosing to study and work in China",
           "title_vi": "",
@@ -90,18 +102,6 @@
           "embed": "",
           "image": "http://www.breakingnewsenglish.com/2611/261116-ground-stop-at-us-airports1.jpg",
           "duration": ""
-        },
-        {
-          "title": "France blames Iran for cyberattack on freezers",
-          "title_vi": "",
-          "link": "https://breakingnewsenglish.com/2611/261112-supermarket-freezer-cyberattack.html",
-          "pubDate": "Thu, 12 Nov 2026 00:30:00 GMT",
-          "summary": "Nov 12, 2026. France has blamed Iran for a cyberattack on freezers and refrigerators in French supermarkets.",
-          "summary_vi": "",
-          "audio": "https://breakingnewsenglish.com/2611/261112-supermarket-freezer-cyberattack.mp3",
-          "embed": "",
-          "image": "http://www.breakingnewsenglish.com/2611/261112-supermarket-freezer-cyberattack1.jpg",
-          "duration": ""
         }
       ]
     },
@@ -110,6 +110,78 @@
       "name": "News in Levels (tin hằng ngày, 3 cấp độ đọc)",
       "source_url": "https://www.newsinlevels.com/",
       "items": [
+        {
+          "title": "AI is changing math – level 1",
+          "title_vi": "",
+          "link": "https://www.newsinlevels.com/products/ai-is-changing-math-level-1/",
+          "pubDate": "Thu, 10 Dec 2026 06:00:36 +0000",
+          "summary": "10-12-2026 07:00 AI can now solve very hard math problems. It is sometimes faster and better than people. Because of this, some math experts worry about their future jobs. Some experts say that computers will not replace people. They explain that math is not only about finding the right answer. It is about understanding why things are true and asking...",
+          "summary_vi": "",
+          "audio": "",
+          "embed": "",
+          "image": "",
+          "duration": ""
+        },
+        {
+          "title": "AI is changing math – level 2",
+          "title_vi": "",
+          "link": "https://www.newsinlevels.com/products/ai-is-changing-math-level-2/",
+          "pubDate": "Thu, 10 Dec 2026 06:00:36 +0000",
+          "summary": "10-12-2026 07:00 AI is now very good at solving difficult math problems and proving mathematical ideas. It is sometimes even better than human experts. Recently, an AI system produced a proof for the famous Riemann Hypothesis, which made some mathematicians worry about losing their jobs. But some mathematicians say that machines will not replace humans anytime soon. Real math is...",
+          "summary_vi": "",
+          "audio": "",
+          "embed": "",
+          "image": "",
+          "duration": ""
+        },
+        {
+          "title": "AI is changing math – level 3",
+          "title_vi": "",
+          "link": "https://www.newsinlevels.com/products/ai-is-changing-math-level-3/",
+          "pubDate": "Thu, 10 Dec 2026 06:00:36 +0000",
+          "summary": "10-12-2026 07:00 AI has become remarkably skilled at proving precisely stated mathematical conjectures, outperforming human mathematicians in certain areas and even producing a recent proof of the famous Riemann Hypothesis. This rapid progress has left some researchers anxious that their profession could become obsolete. However, leading mathematicians argue that mathematics is not simply about...",
+          "summary_vi": "",
+          "audio": "",
+          "embed": "",
+          "image": "",
+          "duration": ""
+        },
+        {
+          "title": "Egypt’s pyramid restoration – level 1",
+          "title_vi": "",
+          "link": "https://www.newsinlevels.com/products/egypts-pyramid-restoration-level-1/",
+          "pubDate": "Wed, 09 Dec 2026 14:00:08 +0000",
+          "summary": "09-12-2026 15:00 Workers in Egypt are fixing a pyramid called Menkaure. This pyramid is close to the Sphinx and the two large pyramids at Giza. Workers want to put granite on top of the pyramid. It will look new. But some people are not happy about it. An expert, Monica Hanna, thinks that it is a silly idea. It breaks...",
+          "summary_vi": "",
+          "audio": "",
+          "embed": "",
+          "image": "",
+          "duration": ""
+        },
+        {
+          "title": "Egypt’s pyramid restoration – level 2",
+          "title_vi": "",
+          "link": "https://www.newsinlevels.com/products/egypts-pyramid-restoration-level-2/",
+          "pubDate": "Wed, 09 Dec 2026 14:00:08 +0000",
+          "summary": "09-12-2026 15:00 A video showing renovation work on Egypt’s Menkaure Pyramid made many people angry. Workers put a granite layer on top of a pyramid which is very close to the Sphinx and the larger Kharfe and Cheops pyramids at Giza. Some people call the project the project of the century which wants to bring back the pyramid’s original style....",
+          "summary_vi": "",
+          "audio": "",
+          "embed": "",
+          "image": "",
+          "duration": ""
+        },
+        {
+          "title": "Egypt’s pyramid restoration – level 3",
+          "title_vi": "",
+          "link": "https://www.newsinlevels.com/products/egypts-pyramid-restoration-level-3/",
+          "pubDate": "Wed, 09 Dec 2026 14:00:08 +0000",
+          "summary": "09-12-2026 15:00 Renovation work on Egypt’s Menkaure Pyramid, which sits beside the Sphinx and the larger Khafre and Cheops pyramids at Giza, specifically the reinstallation of a granite layer, has sparked controversy. Mostafa Waziri, the head of Egypt’s Supreme Council of Antiquities, shared a video of workers setting granite blocks on the pyramid’s base, deeming it ‘the project of the...",
+          "summary_vi": "",
+          "audio": "",
+          "embed": "",
+          "image": "",
+          "duration": ""
+        },
         {
           "title": "Norway’s new gender quotas for universities – level 1",
           "title_vi": "",
@@ -128,78 +200,6 @@
           "link": "https://www.newsinlevels.com/products/norways-new-gender-quotas-for-universities-level-2/",
           "pubDate": "Wed, 09 Dec 2026 06:00:32 +0000",
           "summary": "09-12-2026 07:00 Norway is introducing gender quotas for men in university admissions starting in January, which reverses policies traditionally used to support women. Because women now represent over 60% of university applicants in Norway, and roughly 90% of students in fields like criminology, nursing, and social work, universities will be allowed to reserve at least 20% of places for male...",
-          "summary_vi": "",
-          "audio": "",
-          "embed": "",
-          "image": "",
-          "duration": ""
-        },
-        {
-          "title": "Norway’s new gender quotas for universities – level 3",
-          "title_vi": "",
-          "link": "https://www.newsinlevels.com/products/norways-new-gender-quotas-for-universities-level-3/",
-          "pubDate": "Wed, 09 Dec 2026 06:00:32 +0000",
-          "summary": "09-12-2026 07:00 Norway is introducing gender quotas for men in university admissions starting in January, which reverses policies traditionally used to support women. Because women now represent over 60% of university applicants in Norway, and roughly 90% of students in fields like criminology, nursing, and social work, universities will be allowed to reserve at least 20% of places for male...",
-          "summary_vi": "",
-          "audio": "",
-          "embed": "",
-          "image": "",
-          "duration": ""
-        },
-        {
-          "title": "Is money safe in the bank? – level 1",
-          "title_vi": "",
-          "link": "https://www.newsinlevels.com/products/is-money-safe-in-the-bank-level-1/",
-          "pubDate": "Tue, 08 Dec 2026 14:00:59 +0000",
-          "summary": "08-12-2026 15:00 A big bank in Paraguay recently fails. Almost three million people can not get their money. Soon after, the country’s president loses his job. He goes with the police. The police find that the bank makes bad loans to some companies. These companies belong to its leaders. They hide problems with its money. Paraguay has a special safety...",
-          "summary_vi": "",
-          "audio": "",
-          "embed": "",
-          "image": "",
-          "duration": ""
-        },
-        {
-          "title": "Is money safe in the bank? – level 2",
-          "title_vi": "",
-          "link": "https://www.newsinlevels.com/products/is-money-safe-in-the-bank-level-2/",
-          "pubDate": "Tue, 08 Dec 2026 14:00:59 +0000",
-          "summary": "08-12-2026 15:00 When Paraguay’s Ueno Bank failed, almost three million people suddenly couldn’t use their bank cards or take out their salaries. Soon after, Paraguay’s Senate removed President Santiago Peña from office, and he was arrested along with the former central bank chief. Investigators found that the bank lent millions of dollars to businesses connected to its owners and hid...",
-          "summary_vi": "",
-          "audio": "",
-          "embed": "",
-          "image": "",
-          "duration": ""
-        },
-        {
-          "title": "Is money safe in the bank? – level 3",
-          "title_vi": "",
-          "link": "https://www.newsinlevels.com/products/is-money-safe-in-the-bank-level-3/",
-          "pubDate": "Tue, 08 Dec 2026 14:00:59 +0000",
-          "summary": "08-12-2026 15:00 When Paraguay’s Ueno Bank suddenly collapsed on November 3, nearly three million customers lost access to their accounts, cards, and wages, which triggered a major political crisis that led to the removal and arrest of President Santiago Peña. Central bank inspectors found that the bank had secretly lent around 150 million dollars to companies linked to its own...",
-          "summary_vi": "",
-          "audio": "",
-          "embed": "",
-          "image": "",
-          "duration": ""
-        },
-        {
-          "title": "Spain’s EU leader does not speak English – level 1",
-          "title_vi": "",
-          "link": "https://www.newsinlevels.com/products/spains-eu-leader-does-not-speak-english-level-1/",
-          "pubDate": "Tue, 08 Dec 2026 06:00:51 +0000",
-          "summary": "08-12-2026 07:00 Alberto Núñez Feijóo wins Spain’s election. He may become the next prime minister. He says that he does not speak English. This news starts a big discussion on the internet. Feijóo will meet other EU leaders in Brussels. Many people think that it is a problem. It is not fair, because most Spanish workers must learn English for...",
-          "summary_vi": "",
-          "audio": "",
-          "embed": "",
-          "image": "",
-          "duration": ""
-        },
-        {
-          "title": "Spain’s EU leader does not speak English – level 2",
-          "title_vi": "",
-          "link": "https://www.newsinlevels.com/products/spains-eu-leader-does-not-speak-english-level-2/",
-          "pubDate": "Tue, 08 Dec 2026 06:00:51 +0000",
-          "summary": "08-12-2026 07:00 Alberto Núñez Feijóo, the winner of Spain’s recent election and likely next prime minister, said that he cannot speak English. His comment started a big debate online because he will soon represent Spain at EU meetings in Brussels. Many people say it is embarrassing and unfair, especially because regular workers in Spain need English to get good jobs,...",
           "summary_vi": "",
           "audio": "",
           "embed": "",
